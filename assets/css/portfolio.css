@@ -415,6 +415,24 @@ nav a:hover {
   letter-spacing: 0.055em;
 }
 
+.publication-distinction {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin: 10px 0 12px;
+  color: #765030;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.oral-presentation {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-style: italic;
+  font-weight: 700;
+}
+
 .authors {
   margin: 0 0 14px;
   color: #49565e;
